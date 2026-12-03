@@ -1,5 +1,11 @@
 [
   {
+    "site": "mymoneytoolkit.app",
+    "title": "มีเงินเท่านี้ ปลดล็อกอะไรได้บ้าง",
+    "url": "https://mymoneytoolkit.app/posts/wealth-unlock",
+    "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
     "site": "somkiat.cc",
     "title": "มาลองใช้งาน pg_pinecone เพื่อค้นหาแบบ vector ใน PostgreSQL กัน",
     "url": "https://www.somkiat.cc/pg_pinecone-in-postgresql/",
@@ -46,12 +52,6 @@
     "title": "On-site networking setup with 5G network",
     "url": "https://karnwong.me/posts/2026/11/on-site-networking-setup-with-5g-network/",
     "published": "2026-11-24T00:00:00.000Z"
-  },
-  {
-    "site": "mymoneytoolkit.app",
-    "title": "คุณผ่านวิกฤตมาแล้วกี่ครั้ง? ย้อนดูว่าตลาดเคยพังแค่ไหน แล้วฟื้นนานเท่าไร",
-    "url": "https://mymoneytoolkit.app/posts/crisis-survivor",
-    "published": "2026-11-22T00:00:00.000Z"
   },
   {
     "site": "jitrak.dev",
