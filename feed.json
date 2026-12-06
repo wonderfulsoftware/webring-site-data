@@ -6,6 +6,24 @@
     "published": "2026-12-05T04:49:22.000Z"
   },
   {
+    "site": "xiengperm.dev",
+    "title": "9 เว็บลับฝีมือเขียนโค้ดในยุค vibe coding",
+    "url": "https://xiengperm.dev/posts/coding-practice-platforms-vibe-coding-th/",
+    "published": "2026-12-05T00:00:00.000Z"
+  },
+  {
+    "site": "birdmusic.cc",
+    "title": "ใช้ Orca Bot เชื่อม Google Antigravity IDE สร้างทีมบอทช่วยทำงานอัตโนมัติ (รวมของฟรีที่ใช้ได้จริง)",
+    "url": "https://birdmusic.cc/2026/12/05/orca-bot-antigravity-ide-automation.html",
+    "published": "2026-12-05T00:00:00.000Z"
+  },
+  {
+    "site": "debuggingsoft.com",
+    "title": "เส้นทางการเป็น Microsoft MVP",
+    "url": "https://naiwaen.debuggingsoft.com/2026/12/how-i-finally-became-microsoft-mvp/",
+    "published": "2026-12-04T14:00:45.000Z"
+  },
+  {
     "site": "myifew.com",
     "title": "Brooks Cascadia 20 สำหรับเส้นทางไทย: รองเท้าวิ่งเทรลสายอเนกประสงค์คุ้มไหม",
     "url": "https://myifew.com/8694/brooks-cascadia-20-%e0%b8%aa%e0%b8%b3%e0%b8%ab%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b9%80%e0%b8%aa%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b9%84%e0%b8%97%e0%b8%a2-%e0%b8%a3%e0%b8%ad%e0%b8%87/",
@@ -22,12 +40,6 @@
     "title": "วิธีการทำ Drag to Swap หรือ การลากและวางใน React และ Next.js ด้วย Swapy",
     "url": "https://creaml4tt3.me/blogs/drag-to-swap-react-next-js-swapy",
     "published": "2026-12-01T04:16:19.798Z"
-  },
-  {
-    "site": "debuggingsoft.com",
-    "title": "Trying Blazor AI Components (Experimental .NET 11) + AG-UI with MudBlazor",
-    "url": "https://naiwaen.debuggingsoft.com/2026/12/trying-blazor-ai-components-experimental-net-11-ag-ui-with-mudblazor-en/",
-    "published": "2026-11-30T21:55:00.000Z"
   },
   {
     "site": "blog.ninprd.com",
@@ -82,12 +94,6 @@
     "title": "Coding with AI",
     "url": "https://gunt.in.th/blog/coding-with-ai",
     "published": "2026-11-03T19:30:00.000Z"
-  },
-  {
-    "site": "xiengperm.dev",
-    "title": "รวมตลาด Agent Skills 2026 (ตอนนี้ขาย skill ได้แล้วด้วย)",
-    "url": "https://xiengperm.dev/posts/agent-skills-marketplace-2026-th/",
-    "published": "2026-11-02T00:00:00.000Z"
   },
   {
     "site": "chakkritton.com",
@@ -214,12 +220,6 @@
     "title": "แชร์ประสบการณ์ ฝึกงาน 6 เดือนที่ BorntoDev ในตำแหน่ง Tech Consultant",
     "url": "https://cwayusu.dev/th/blog/borntodev-internship",
     "published": "2026-04-05T00:00:00.000Z"
-  },
-  {
-    "site": "birdmusic.cc",
-    "title": "เปลี่ยน LINE ให้เป็น AI ส่วนตัว: เจาะลึกการสร้าง OpenClaw บน DigitalOcean ด้วยตัวเอง",
-    "url": "https://birdmusic.cc/2026/03/23/openclaw-personal-ai-on-digitalocean.html",
-    "published": "2026-03-23T00:00:00.000Z"
   },
   {
     "site": "sujamess.com",
