@@ -1,5 +1,11 @@
 [
   {
+    "site": "somkiat.cc",
+    "title": "ทำความเข้าใจกับ Model-driven vs Code-driven กัน",
+    "url": "https://www.somkiat.cc/model-driven-vs-code-driven-in-llm/",
+    "published": "2026-12-12T10:02:37.000Z"
+  },
+  {
     "site": "myifew.com",
     "title": "Helinox Chair One: เก้าอี้แคมป์เบา พกง่าย เหมาะกับทริปแบบไหน",
     "url": "https://myifew.com/8726/helinox-chair-one-%e0%b9%80%e0%b8%81%e0%b9%89%e0%b8%b2%e0%b8%ad%e0%b8%b5%e0%b9%89%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b8%9b%e0%b9%8c%e0%b9%80%e0%b8%9a%e0%b8%b2-%e0%b8%9e%e0%b8%81%e0%b8%87%e0%b9%88%e0%b8%b2/",
@@ -22,12 +28,6 @@
     "title": "Jenkins with Microsoft 365 Mail",
     "url": "https://naiwaen.debuggingsoft.com/2026/12/jenkins-with-microsoft-365-mail/",
     "published": "2026-12-10T07:44:19.000Z"
-  },
-  {
-    "site": "somkiat.cc",
-    "title": "ทำความรู้จักกับ Mise",
-    "url": "https://www.somkiat.cc/hello-mise-en-place/",
-    "published": "2026-12-08T16:17:50.000Z"
   },
   {
     "site": "jitrak.dev",
