@@ -2624,7 +2624,6 @@
     "description": null,
     "backlink": null,
     "lastUpdated": "2026-12-13T11:35:47.122Z",
-    "number": 141,
     "owner": "somboytiger"
   },
   "sagelga.com": {
@@ -2819,5 +2818,19 @@
     "lastUpdated": "2026-12-13T11:36:40.501Z",
     "number": 154,
     "owner": "whyzotee"
+  },
+  "me.yukisen.com": {
+    "url": "https://me.yukisen.com",
+    "mobileImageUrlV2": "https://wonderfulsoftware.github.io/webring-site-screenshots/me.yukisen.com_375w@2x.png",
+    "blurhash": "vTPjDTV@?ckC00oKt7bH8_ayt7a}t8j[oLWV_3a|V@j[~qazRjj[?bWVRjoL",
+    "screenshotUpdatedAt": "2026-12-14T04:54:34.927Z",
+    "description": "Ayo! สวัสดี ผมชื่อ สุทธิสาร ทองประสพ (เสือ) หรืออีกชื่อว่า SomboyTiger ผมคือ Software Developer ที่เชี่ยวชาญ Web, Back-End และ Cloud Infrastructure ที่หลงไหลเกี่ยวกับ Coding",
+    "backlink": {
+      "rect": "303:36.5:36:2542.875",
+      "href": "https://webring.wonderful.software#me.oreshi.com"
+    },
+    "lastUpdated": "2026-12-14T04:54:34.927Z",
+    "number": 141,
+    "owner": "somboytiger"
   }
 }
