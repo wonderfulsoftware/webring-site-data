@@ -14,7 +14,6 @@
       <outline text="srakrn.me" title="srakrn.me" type="rss" xmlUrl="https://srakrn.me/bio/feed/" htmlUrl="https://srakrn.me"/>
       <outline text="knowlats.dev" title="knowlats.dev" type="rss" xmlUrl="https://knowlats.dev/feed.xml" htmlUrl="https://knowlats.dev"/>
       <outline text="petepittawat.dev" title="petepittawat.dev" type="rss" xmlUrl="https://petepittawat.dev/rss/" htmlUrl="https://petepittawat.dev"/>
-      <outline text="jojoee.com" title="jojoee.com" type="rss" xmlUrl="https://jojoee.com/feed/" htmlUrl="https://jojoee.com"/>
       <outline text="rayriffy.com" title="rayriffy.com" type="rss" xmlUrl="https://rayriffy.com/feed.rss" htmlUrl="https://rayriffy.com"/>
       <outline text="kusumotolab.com" title="kusumotolab.com" type="rss" xmlUrl="https://kusumotolab.com/rss/" htmlUrl="https://kusumotolab.com"/>
       <outline text="neizod.dev" title="neizod.dev" type="rss" xmlUrl="https://neizod.dev/feed.xml" htmlUrl="https://neizod.dev"/>
@@ -28,7 +27,6 @@
       <outline text="pontakorn.dev" title="pontakorn.dev" type="rss" xmlUrl="https://pontakorn.dev/rss.xml" htmlUrl="https://pontakorn.dev"/>
       <outline text="llun.me" title="llun.me" type="rss" xmlUrl="https://www.llun.me/feeds/atom.xml" htmlUrl="https://www.llun.me"/>
       <outline text="t6tg.com" title="t6tg.com" type="rss" xmlUrl="https://t6tg.com/rss.xml" htmlUrl="https://t6tg.com"/>
-      <outline text="thanapon.info" title="thanapon.info" type="rss" xmlUrl="https://thanapon.info/feed/" htmlUrl="https://thanapon.info"/>
       <outline text="blog.oatto.dev" title="blog.oatto.dev" type="rss" xmlUrl="https://blog.oatto.dev/feed.xml" htmlUrl="https://blog.oatto.dev"/>
       <outline text="toupawa.com" title="toupawa.com" type="rss" xmlUrl="https://toupawa.com/rss/" htmlUrl="https://toupawa.com"/>
       <outline text="karnwong.me" title="karnwong.me" type="rss" xmlUrl="https://karnwong.me/posts/rss.xml" htmlUrl="https://karnwong.me"/>
@@ -47,7 +45,6 @@
       <outline text="boonsong.dev" title="boonsong.dev" type="rss" xmlUrl="https://boonsong.dev/rss.xml" htmlUrl="https://boonsong.dev"/>
       <outline text="poom.dev" title="poom.dev" type="rss" xmlUrl="https://poom.dev/rss.xml" htmlUrl="https://poom.dev"/>
       <outline text="kajame.xyz" title="kajame.xyz" type="rss" xmlUrl="https://www.kajame.xyz/feed.xml" htmlUrl="https://kajame.xyz"/>
-      <outline text="janescience.com" title="janescience.com" type="rss" xmlUrl="https://janescience.com/feed.xml" htmlUrl="https://janescience.com"/>
       <outline text="yuttakhanb.dev" title="yuttakhanb.dev" type="rss" xmlUrl="https://yuttakhanb.dev/rss.xml" htmlUrl="https://yuttakhanb.dev/"/>
       <outline text="anuwong.com" title="anuwong.com" type="rss" xmlUrl="https://www.anuwong.com/rss.xml" htmlUrl="https://www.anuwong.com"/>
       <outline text="siravijbb.com" title="siravijbb.com" type="rss" xmlUrl="https://siravijbb.com/feed.rss" htmlUrl="https://siravijbb.com"/>
@@ -59,7 +56,6 @@
       <outline text="annibuliful-lab.dev" title="annibuliful-lab.dev" type="rss" xmlUrl="https://annibuliful-lab.dev/rss.xml" htmlUrl="https://annibuliful-lab.dev/"/>
       <outline text="mikelopster.dev" title="mikelopster.dev" type="rss" xmlUrl="https://www.mikelopster.dev/rss.xml" htmlUrl="https://mikelopster.dev"/>
       <outline text="blog.ninprd.com" title="blog.ninprd.com" type="rss" xmlUrl="https://blog.ninprd.com/rss.xml" htmlUrl="https://blog.ninprd.com"/>
-      <outline text="wawasabii.com" title="wawasabii.com" type="rss" xmlUrl="https://wawasabii.com/blog/feed/" htmlUrl="https://wawasabii.com"/>
       <outline text="sujamess.com" title="sujamess.com" type="rss" xmlUrl="https://sujamess.com/rss.xml" htmlUrl="https://sujamess.com"/>
       <outline text="punn.dev" title="punn.dev" type="rss" xmlUrl="https://punn.dev/api/feed" htmlUrl="https://punn.dev"/>
       <outline text="zartre.com" title="zartre.com" type="rss" xmlUrl="https://blog.zartre.com/feed" htmlUrl="https://zartre.com"/>
@@ -70,7 +66,6 @@
       <outline text="chakkritton.com" title="chakkritton.com" type="rss" xmlUrl="https://chakkritton.com/feed.xml" htmlUrl="https://chakkritton.com"/>
       <outline text="amiearth.com" title="amiearth.com" type="rss" xmlUrl="https://www.amiearth.com/feed.xml" htmlUrl="https://amiearth.com"/>
       <outline text="pichayapon.com" title="pichayapon.com" type="rss" xmlUrl="https://pichayapon.com/rss.xml" htmlUrl="https://pichayapon.com"/>
-      <outline text="evanrintho.buzz" title="evanrintho.buzz" type="rss" xmlUrl="https://blog.evanrintho.buzz/rss.xml" htmlUrl="https://evanrintho.buzz"/>
       <outline text="blog.luckytime1996.dev" title="blog.luckytime1996.dev" type="rss" xmlUrl="https://blog.luckytime1996.dev/rss.xml" htmlUrl="https://blog.luckytime1996.dev"/>
       <outline text="fasu.dev" title="fasu.dev" type="rss" xmlUrl="https://fasu.dev/rss.xml" htmlUrl="https://fasu.dev"/>
       <outline text="xiengperm.dev" title="xiengperm.dev" type="rss" xmlUrl="https://xiengperm.dev/rss.xml" htmlUrl="https://xiengperm.dev"/>
