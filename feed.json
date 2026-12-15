@@ -1,5 +1,17 @@
 [
   {
+    "site": "somkiat.cc",
+    "title": "Playwright :: ทดสอบระบบ web ที่พัฒนาด้วย Flutter",
+    "url": "https://www.somkiat.cc/playwright-testing-for-flutter-web/",
+    "published": "2026-12-15T06:15:00.000Z"
+  },
+  {
+    "site": "myifew.com",
+    "title": "เดินป่าไม่ให้เท้าพอง เริ่มแก้ก่อนตุ่มน้ำจะมา",
+    "url": "https://myifew.com/8729/%e0%b9%80%e0%b8%94%e0%b8%b4%e0%b8%99%e0%b8%9b%e0%b9%88%e0%b8%b2%e0%b9%84%e0%b8%a1%e0%b9%88%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b9%80%e0%b8%97%e0%b9%89%e0%b8%b2%e0%b8%9e%e0%b8%ad%e0%b8%87-%e0%b9%80%e0%b8%a3/",
+    "published": "2026-12-15T06:03:30.000Z"
+  },
+  {
     "site": "mikkipastel.com",
     "title": "สั่งงาน Google Antigravity แบบรีโมทยังไง แบบไม่ต้องพึ่งแอพอื่น?",
     "url": "https://www.mikkipastel.com/google-antigravity-remote-control/",
@@ -16,18 +28,6 @@
     "title": "2026",
     "url": "https://www.llun.me/posts/2026-12-12-2026",
     "published": "2026-12-12T22:00:00.000Z"
-  },
-  {
-    "site": "somkiat.cc",
-    "title": "ทำความเข้าใจกับ Model-driven vs Code-driven กัน",
-    "url": "https://www.somkiat.cc/model-driven-vs-code-driven-in-llm/",
-    "published": "2026-12-12T10:02:37.000Z"
-  },
-  {
-    "site": "myifew.com",
-    "title": "Helinox Chair One: เก้าอี้แคมป์เบา พกง่าย เหมาะกับทริปแบบไหน",
-    "url": "https://myifew.com/8726/helinox-chair-one-%e0%b9%80%e0%b8%81%e0%b9%89%e0%b8%b2%e0%b8%ad%e0%b8%b5%e0%b9%89%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b8%9b%e0%b9%8c%e0%b9%80%e0%b8%9a%e0%b8%b2-%e0%b8%9e%e0%b8%81%e0%b8%87%e0%b9%88%e0%b8%b2/",
-    "published": "2026-12-11T06:02:37.000Z"
   },
   {
     "site": "karnwong.me",
