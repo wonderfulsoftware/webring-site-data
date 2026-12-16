@@ -1,15 +1,21 @@
 [
   {
     "site": "somkiat.cc",
-    "title": "Playwright :: ทดสอบระบบ web ที่พัฒนาด้วย Flutter",
-    "url": "https://www.somkiat.cc/playwright-testing-for-flutter-web/",
-    "published": "2026-12-15T06:15:00.000Z"
+    "title": "Playwright 1.66 :: มีอะไรเพิ่มเข้ามาบ้าง ?",
+    "url": "https://www.somkiat.cc/new-in-playwright-1-66/",
+    "published": "2026-12-16T06:27:34.000Z"
   },
   {
     "site": "myifew.com",
-    "title": "เดินป่าไม่ให้เท้าพอง เริ่มแก้ก่อนตุ่มน้ำจะมา",
-    "url": "https://myifew.com/8729/%e0%b9%80%e0%b8%94%e0%b8%b4%e0%b8%99%e0%b8%9b%e0%b9%88%e0%b8%b2%e0%b9%84%e0%b8%a1%e0%b9%88%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b9%80%e0%b8%97%e0%b9%89%e0%b8%b2%e0%b8%9e%e0%b8%ad%e0%b8%87-%e0%b9%80%e0%b8%a3/",
-    "published": "2026-12-15T06:03:30.000Z"
+    "title": "สันหนอกวัว ต้องเผื่อแรงให้ทางกลับด้วย",
+    "url": "https://myifew.com/8736/%e0%b8%aa%e0%b8%b1%e0%b8%99%e0%b8%ab%e0%b8%99%e0%b8%ad%e0%b8%81%e0%b8%a7%e0%b8%b1%e0%b8%a7-%e0%b8%95%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%9c%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b9%81%e0%b8%a3%e0%b8%87/",
+    "published": "2026-12-16T06:02:34.000Z"
+  },
+  {
+    "site": "karnwong.me",
+    "title": "Linux Distro does matter for software development",
+    "url": "https://karnwong.me/posts/2026/12/linux-distro-does-matter-for-software-development/",
+    "published": "2026-12-16T00:00:00.000Z"
   },
   {
     "site": "mikkipastel.com",
@@ -28,12 +34,6 @@
     "title": "2026",
     "url": "https://www.llun.me/posts/2026-12-12-2026",
     "published": "2026-12-12T22:00:00.000Z"
-  },
-  {
-    "site": "karnwong.me",
-    "title": "Apparently you can use SIG's agent-sandbox for ephemeral VMs",
-    "url": "https://karnwong.me/posts/2026/12/apparently-you-can-use-sigs-agent-sandbox-for-ephemeral-vms/",
-    "published": "2026-12-11T00:00:00.000Z"
   },
   {
     "site": "tantatorn.xyz",
