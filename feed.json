@@ -1,5 +1,17 @@
 [
   {
+    "site": "creaml4tt3.me",
+    "title": "ทำ semantic search บนเครื่องในแอป Tauri กับ Rust ยังไง? ทำไม threshold เดียวถึงไม่พอ",
+    "url": "https://creaml4tt3.me/blogs/on-device-semantic-search-tauri-rust-thoth",
+    "published": "2026-12-16T12:46:14.513Z"
+  },
+  {
+    "site": "debuggingsoft.com",
+    "title": "จดจาก Quant Bootcamp 26: Intro to Quant research and Options Strategies",
+    "url": "https://naiwaen.debuggingsoft.com/2026/12/quant-bootcamp-26-intro-to-quant-research-and-options-strategies/",
+    "published": "2026-12-16T12:04:57.000Z"
+  },
+  {
     "site": "somkiat.cc",
     "title": "Playwright 1.66 :: มีอะไรเพิ่มเข้ามาบ้าง ?",
     "url": "https://www.somkiat.cc/new-in-playwright-1-66/",
@@ -12,6 +24,12 @@
     "published": "2026-12-16T06:02:34.000Z"
   },
   {
+    "site": "dt.in.th",
+    "title": "Using kigou to make AI responses easier to scan",
+    "url": "https://dt.in.th/Kigou",
+    "published": "2026-12-16T00:00:00.000Z"
+  },
+  {
     "site": "karnwong.me",
     "title": "Linux Distro does matter for software development",
     "url": "https://karnwong.me/posts/2026/12/linux-distro-does-matter-for-software-development/",
@@ -22,12 +40,6 @@
     "title": "สั่งงาน Google Antigravity แบบรีโมทยังไง แบบไม่ต้องพึ่งแอพอื่น?",
     "url": "https://www.mikkipastel.com/google-antigravity-remote-control/",
     "published": "2026-12-14T11:45:34.000Z"
-  },
-  {
-    "site": "debuggingsoft.com",
-    "title": "จดจาก Quant Bootcamp 26: AI for Factor Model",
-    "url": "https://naiwaen.debuggingsoft.com/2026/12/quant-bootcamp-26-ai-for-factor-model/",
-    "published": "2026-12-13T09:13:06.000Z"
   },
   {
     "site": "llun.me",
@@ -72,12 +84,6 @@
     "published": "2026-12-05T00:00:00.000Z"
   },
   {
-    "site": "creaml4tt3.me",
-    "title": "วิธีการทำ Drag to Swap หรือ การลากและวางใน React และ Next.js ด้วย Swapy",
-    "url": "https://creaml4tt3.me/blogs/drag-to-swap-react-next-js-swapy",
-    "published": "2026-12-01T04:16:19.798Z"
-  },
-  {
     "site": "blog.ninprd.com",
     "title": "จด ๆ จากงาน Building What Matters ของ KBTG",
     "url": "https://blog.ninprd.com/blog/summarize-building-what-matters-meetup-kbtg/",
@@ -88,12 +94,6 @@
     "title": "AI coding ≠ Agentic SDLC: เขียนโค้ดได้เร็วขึ้นยังไม่ใช่ทั้งวงจร แล้ว requirements, design หรือ QA ควรเป็นเฟสที่มี agent ช่วยก่อน",
     "url": "https://amiearth.com/blog/ai-coding-not-agentic-sdlc",
     "published": "2026-11-26T00:00:00.000Z"
-  },
-  {
-    "site": "dt.in.th",
-    "title": "OpenThai 2.0 OCR in the browser",
-    "url": "https://dt.in.th/OpenThaiOCRWebDemo",
-    "published": "2026-11-15T00:00:00.000Z"
   },
   {
     "site": "nutchanon.org",
