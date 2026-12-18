@@ -1,5 +1,17 @@
 [
   {
+    "site": "somkiat.cc",
+    "title": "ทาง Anthropic ได้ปล่อย SDK สำหรับภาษา Rust ออกมาแล้ว",
+    "url": "https://www.somkiat.cc/hello-anthropic-sdk-for-rust/",
+    "published": "2026-12-17T15:11:06.000Z"
+  },
+  {
+    "site": "yothinix.com",
+    "title": "Scenic Marathon Nakhon Phanom 2026: A Half Marathon Journey",
+    "url": "https://yothinix.com/scenic-marathon-nakhon-phanom-2026/",
+    "published": "2026-12-17T07:57:00.000Z"
+  },
+  {
     "site": "creaml4tt3.me",
     "title": "ทำ semantic search บนเครื่องในแอป Tauri กับ Rust ยังไง? ทำไม threshold เดียวถึงไม่พอ",
     "url": "https://creaml4tt3.me/blogs/on-device-semantic-search-tauri-rust-thoth",
@@ -10,12 +22,6 @@
     "title": "จดจาก Quant Bootcamp 26: Intro to Quant research and Options Strategies",
     "url": "https://naiwaen.debuggingsoft.com/2026/12/quant-bootcamp-26-intro-to-quant-research-and-options-strategies/",
     "published": "2026-12-16T12:04:57.000Z"
-  },
-  {
-    "site": "somkiat.cc",
-    "title": "Playwright 1.66 :: มีอะไรเพิ่มเข้ามาบ้าง ?",
-    "url": "https://www.somkiat.cc/new-in-playwright-1-66/",
-    "published": "2026-12-16T06:27:34.000Z"
   },
   {
     "site": "myifew.com",
@@ -124,12 +130,6 @@
     "title": "สร้าง Skill ให้ AI ทำงานซ้ำได้ ด้วยพรอมป์ต์เดียว",
     "url": "https://blog.oatto.dev/2026/10/24/create-ai-skill-with-prompt.html",
     "published": "2026-10-24T00:00:00.000Z"
-  },
-  {
-    "site": "yothinix.com",
-    "title": "Musing: คำตอบไม่สำคัญเท่ากับการเลือก",
-    "url": "https://yothinix.com/choosing-over-answers/",
-    "published": "2026-10-18T04:34:33.000Z"
   },
   {
     "site": "icez.net",
