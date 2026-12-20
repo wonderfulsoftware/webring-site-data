@@ -1,5 +1,11 @@
 [
   {
+    "site": "debuggingsoft.com",
+    "title": "จดๆจาก Global AI Nights – Bangkok",
+    "url": "https://naiwaen.debuggingsoft.com/2026/12/recap-global-ai-nights-bangkok/",
+    "published": "2026-12-19T02:13:00.000Z"
+  },
+  {
     "site": "mikkipastel.com",
     "title": "สอนสร้าง video ด้วย Dream Render แบบจับมือทำ",
     "url": "https://www.mikkipastel.com/how-to-create-ai-video-dream-render/",
@@ -28,12 +34,6 @@
     "title": "ทำ semantic search บนเครื่องในแอป Tauri กับ Rust ยังไง? ทำไม threshold เดียวถึงไม่พอ",
     "url": "https://creaml4tt3.me/blogs/on-device-semantic-search-tauri-rust-thoth",
     "published": "2026-12-16T12:46:14.513Z"
-  },
-  {
-    "site": "debuggingsoft.com",
-    "title": "จดจาก Quant Bootcamp 26: Intro to Quant research and Options Strategies",
-    "url": "https://naiwaen.debuggingsoft.com/2026/12/quant-bootcamp-26-intro-to-quant-research-and-options-strategies/",
-    "published": "2026-12-16T12:04:57.000Z"
   },
   {
     "site": "dt.in.th",
