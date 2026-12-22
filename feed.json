@@ -1,27 +1,27 @@
 [
   {
+    "site": "somkiat.cc",
+    "title": "บันทึกการอ่านบทความเรื่อง Testing for coding agents",
+    "url": "https://www.somkiat.cc/note-testing-for-coding-agents/",
+    "published": "2026-12-21T15:00:19.000Z"
+  },
+  {
+    "site": "debuggingsoft.com",
+    "title": "[.NET4.x] Error MSB3323: Unable to find manifest signing certificate in the certificate store [PATH_TO_YOUR_csproj]",
+    "url": "https://naiwaen.debuggingsoft.com/2026/12/net4-x-error-msb3323-unable-to-find-manifest-signing-certificate-in-the-certificate-store-path_to_your_csproj/",
+    "published": "2026-12-21T07:45:18.000Z"
+  },
+  {
     "site": "myifew.com",
     "title": "AI ทำให้แต่ละคนทำงานเร็วขึ้น แต่ทีมอาจช้าลง",
     "url": "https://myifew.com/8750/superteam-with-ai-performance/",
     "published": "2026-12-21T03:55:16.000Z"
   },
   {
-    "site": "debuggingsoft.com",
-    "title": "จดๆจาก Global AI Nights – Bangkok",
-    "url": "https://naiwaen.debuggingsoft.com/2026/12/recap-global-ai-nights-bangkok/",
-    "published": "2026-12-19T02:13:00.000Z"
-  },
-  {
     "site": "mikkipastel.com",
     "title": "สอนสร้าง video ด้วย Dream Render แบบจับมือทำ",
     "url": "https://www.mikkipastel.com/how-to-create-ai-video-dream-render/",
     "published": "2026-12-18T12:52:42.000Z"
-  },
-  {
-    "site": "somkiat.cc",
-    "title": "ทาง Anthropic ได้ปล่อย SDK สำหรับภาษา Rust ออกมาแล้ว",
-    "url": "https://www.somkiat.cc/hello-anthropic-sdk-for-rust/",
-    "published": "2026-12-17T15:11:06.000Z"
   },
   {
     "site": "yothinix.com",
