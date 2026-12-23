@@ -1,27 +1,33 @@
 [
   {
+    "site": "myifew.com",
+    "title": "ผาแง่มหลวง เส้นทางผาสองฤดูที่หนูอยากชวนทำความรู้จัก",
+    "url": "https://myifew.com/8761/%e0%b8%9c%e0%b8%b2%e0%b9%81%e0%b8%87%e0%b9%88%e0%b8%a1%e0%b8%ab%e0%b8%a5%e0%b8%a7%e0%b8%87-%e0%b9%80%e0%b8%aa%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%9c%e0%b8%b2%e0%b8%aa%e0%b8%ad%e0%b8%87/",
+    "published": "2026-12-23T06:03:25.000Z"
+  },
+  {
     "site": "debuggingsoft.com",
     "title": "ลอง Nanbeige4.3-3B-GGUF ทำไมมันใช้แต่ CPU บน 5070TI",
     "url": "https://naiwaen.debuggingsoft.com/2026/12/why-nanbeige4-3-3b-use-only-cpu-tune-5070ti/",
     "published": "2026-12-23T01:29:13.000Z"
   },
   {
-    "site": "myifew.com",
-    "title": "ข้ามลำธารในป่าอย่างไรให้ปลอดภัย เมื่อเส้นทางบังคับให้ลุยน้ำ",
-    "url": "https://myifew.com/8759/%e0%b8%82%e0%b9%89%e0%b8%b2%e0%b8%a1%e0%b8%a5%e0%b8%b3%e0%b8%98%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%99%e0%b8%9b%e0%b9%88%e0%b8%b2%e0%b8%ad%e0%b8%a2%e0%b9%88%e0%b8%b2%e0%b8%87%e0%b9%84%e0%b8%a3%e0%b9%83/",
-    "published": "2026-12-22T06:03:38.000Z"
-  },
-  {
     "site": "karnwong.me",
-    "title": "Book Highlights - Assorted Quotes from Technical Books by Various",
-    "url": "https://karnwong.me/posts/2026/12/book-highlights---assorted-quotes-from-technical-books-by-various/",
-    "published": "2026-12-22T00:00:00.000Z"
+    "title": "A look through my custom utilities",
+    "url": "https://karnwong.me/posts/2026/12/a-look-through-my-custom-utilities/",
+    "published": "2026-12-23T00:00:00.000Z"
   },
   {
     "site": "somkiat.cc",
     "title": "บันทึกการอ่านบทความเรื่อง Testing for coding agents",
     "url": "https://www.somkiat.cc/note-testing-for-coding-agents/",
     "published": "2026-12-21T15:00:19.000Z"
+  },
+  {
+    "site": "warongkon.dev",
+    "title": "ผมถามว่าแน่ใจเหรอ แล้ว AI ก็เปลี่ยนคำตอบ",
+    "url": "https://warongkon.dev/ai-agent-that-pushes-back/",
+    "published": "2026-12-20T10:40:00.000Z"
   },
   {
     "site": "mikkipastel.com",
