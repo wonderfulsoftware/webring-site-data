@@ -80,6 +80,7 @@
       <outline text="sirilerk.com" title="sirilerk.com" type="rss" xmlUrl="https://blog.sirilerk.com/rss.xml" htmlUrl="https://sirilerk.com"/>
       <outline text="cwayusu.dev" title="cwayusu.dev" type="rss" xmlUrl="https://cwayusu.dev/th/rss.xml" htmlUrl="https://cwayusu.dev"/>
       <outline text="warongkon.dev" title="warongkon.dev" type="rss" xmlUrl="https://warongkon.dev/articles.xml" htmlUrl="https://warongkon.dev"/>
+      <outline text="jnx03.xyz" title="jnx03.xyz" type="rss" xmlUrl="https://jnx03.xyz/atom.xml" htmlUrl="https://jnx03.xyz"/>
     </outline>
   </body>
 </opml>
