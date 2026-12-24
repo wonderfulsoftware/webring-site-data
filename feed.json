@@ -1,15 +1,21 @@
 [
   {
+    "site": "debuggingsoft.com",
+    "title": "ผีหลอก เมื่ออยู่ๆ Jenkins Job ที่ลบไปแล้วดันทำงานเฉยๆ",
+    "url": "https://naiwaen.debuggingsoft.com/2026/12/jenkins-ghosting-the-deleted-job-is-still-showing-up-th/",
+    "published": "2026-12-24T03:22:59.000Z"
+  },
+  {
+    "site": "mikkipastel.com",
+    "title": "ศัพท์ AI ที่ต้องรู้: Model, Harness, Skill, Context, MCP",
+    "url": "https://www.mikkipastel.com/ai-word-model-harness-skill-context-mcp/",
+    "published": "2026-12-23T15:11:45.000Z"
+  },
+  {
     "site": "myifew.com",
     "title": "ผาแง่มหลวง เส้นทางผาสองฤดูที่หนูอยากชวนทำความรู้จัก",
     "url": "https://myifew.com/8761/%e0%b8%9c%e0%b8%b2%e0%b9%81%e0%b8%87%e0%b9%88%e0%b8%a1%e0%b8%ab%e0%b8%a5%e0%b8%a7%e0%b8%87-%e0%b9%80%e0%b8%aa%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%9c%e0%b8%b2%e0%b8%aa%e0%b8%ad%e0%b8%87/",
     "published": "2026-12-23T06:03:25.000Z"
-  },
-  {
-    "site": "debuggingsoft.com",
-    "title": "ลอง Nanbeige4.3-3B-GGUF ทำไมมันใช้แต่ CPU บน 5070TI",
-    "url": "https://naiwaen.debuggingsoft.com/2026/12/why-nanbeige4-3-3b-use-only-cpu-tune-5070ti/",
-    "published": "2026-12-23T01:29:13.000Z"
   },
   {
     "site": "karnwong.me",
@@ -28,12 +34,6 @@
     "title": "ผมถามว่าแน่ใจเหรอ แล้ว AI ก็เปลี่ยนคำตอบ",
     "url": "https://warongkon.dev/ai-agent-that-pushes-back/",
     "published": "2026-12-20T10:40:00.000Z"
-  },
-  {
-    "site": "mikkipastel.com",
-    "title": "สอนสร้าง video ด้วย Dream Render แบบจับมือทำ",
-    "url": "https://www.mikkipastel.com/how-to-create-ai-video-dream-render/",
-    "published": "2026-12-18T12:52:42.000Z"
   },
   {
     "site": "yothinix.com",
