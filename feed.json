@@ -1,5 +1,11 @@
 [
   {
+    "site": "creaml4tt3.me",
+    "title": "หัวหน้าทีมขอให้ผมหาแอปโน้ต ผมเลยสร้างเองกับ Claude แต่เธอก็ยังลืมว่ามีมันอยู่",
+    "url": "https://creaml4tt3.me/blogs/why-i-built-thoth-notes-app-with-claude",
+    "published": "2026-12-26T19:22:46.238Z"
+  },
+  {
     "site": "myifew.com",
     "title": "2026 — ปีที่ AI เดินได้เร็วกว่าความคิดของเรา",
     "url": "https://myifew.com/8769/ai-year-in-review-2026/",
@@ -42,12 +48,6 @@
     "published": "2026-12-20T10:40:00.000Z"
   },
   {
-    "site": "creaml4tt3.me",
-    "title": "ทำ semantic search บนเครื่องในแอป Tauri กับ Rust ยังไง? ทำไม threshold เดียวถึงไม่พอ",
-    "url": "https://creaml4tt3.me/blogs/on-device-semantic-search-tauri-rust-thoth",
-    "published": "2026-12-16T12:46:14.513Z"
-  },
-  {
     "site": "dt.in.th",
     "title": "Using kigou to make AI responses easier to scan",
     "url": "https://dt.in.th/Kigou",
@@ -79,7 +79,7 @@
   },
   {
     "site": "fasu.dev",
-    "title": "I Rebuilt My AI Second Brain and Measured the Tokens",
+    "title": "I rebuilt my AI second brain and counted tokens",
     "url": "https://fasu.dev/writings/i-rebuilt-my-ai-second-brain-and-measured-the-tokens/",
     "published": "2026-12-06T00:00:00.000Z"
   },
