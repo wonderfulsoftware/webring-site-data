@@ -1,5 +1,11 @@
 [
   {
+    "site": "somkiat.cc",
+    "title": "ทำความรู้จักกับ Property-Based Testing (PBT)",
+    "url": "https://www.somkiat.cc/property-based-testing/",
+    "published": "2026-12-27T05:19:06.000Z"
+  },
+  {
     "site": "creaml4tt3.me",
     "title": "หัวหน้าทีมขอให้ผมหาแอปโน้ต ผมเลยสร้างเองกับ Claude แต่เธอก็ยังลืมว่ามีมันอยู่",
     "url": "https://creaml4tt3.me/blogs/why-i-built-thoth-notes-app-with-claude",
@@ -12,16 +18,16 @@
     "published": "2026-12-26T03:29:17.000Z"
   },
   {
+    "site": "debuggingsoft.com",
+    "title": "ลอง Nanbeige4.3-3B-GGUF ทำไมมันใช้แต่ CPU บน 5070TI",
+    "url": "https://naiwaen.debuggingsoft.com/2026/12/why-nanbeige4-3-3b-use-only-cpu-tune-5070ti/",
+    "published": "2026-12-26T01:29:13.000Z"
+  },
+  {
     "site": "yothinix.com",
     "title": "Working how to work ภาค 2",
     "url": "https://yothinix.com/working-how-to-work-2/",
     "published": "2026-12-25T03:00:00.000Z"
-  },
-  {
-    "site": "debuggingsoft.com",
-    "title": "ผีหลอก เมื่ออยู่ๆ Jenkins Job ที่ลบไปแล้วดันทำงานเฉยๆ",
-    "url": "https://naiwaen.debuggingsoft.com/2026/12/jenkins-ghosting-the-deleted-job-is-still-showing-up-th/",
-    "published": "2026-12-24T03:22:59.000Z"
   },
   {
     "site": "mikkipastel.com",
@@ -34,12 +40,6 @@
     "title": "A look through my custom utilities",
     "url": "https://karnwong.me/posts/2026/12/a-look-through-my-custom-utilities/",
     "published": "2026-12-23T00:00:00.000Z"
-  },
-  {
-    "site": "somkiat.cc",
-    "title": "บันทึกการอ่านบทความเรื่อง Testing for coding agents",
-    "url": "https://www.somkiat.cc/note-testing-for-coding-agents/",
-    "published": "2026-12-21T15:00:19.000Z"
   },
   {
     "site": "warongkon.dev",
