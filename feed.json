@@ -1,5 +1,11 @@
 [
   {
+    "site": "myifew.com",
+    "title": "22 ชั่วโมงกับการทดสอบ Local AI บน Mac mini M5 Pro",
+    "url": "https://myifew.com/8784/benchmark-local-ai-mac-mini-m5-pro/",
+    "published": "2026-12-28T16:20:31.000Z"
+  },
+  {
     "site": "somkiat.cc",
     "title": "ทำความรู้จักกับ Property-Based Testing (PBT)",
     "url": "https://www.somkiat.cc/property-based-testing/",
@@ -10,12 +16,6 @@
     "title": "หัวหน้าทีมขอให้ผมหาแอปโน้ต ผมเลยสร้างเองกับ Claude แต่เธอก็ยังลืมว่ามีมันอยู่",
     "url": "https://creaml4tt3.me/blogs/why-i-built-thoth-notes-app-with-claude",
     "published": "2026-12-26T19:22:46.238Z"
-  },
-  {
-    "site": "myifew.com",
-    "title": "2026 — ปีที่ AI เดินได้เร็วกว่าความคิดของเรา",
-    "url": "https://myifew.com/8769/ai-year-in-review-2026/",
-    "published": "2026-12-26T03:29:17.000Z"
   },
   {
     "site": "debuggingsoft.com",
