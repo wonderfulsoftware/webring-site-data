@@ -1,5 +1,29 @@
 [
   {
+    "site": "sirilerk.com",
+    "title": "Summary 2026",
+    "url": "https://blog.sirilerk.com/blog/summary-2026/",
+    "published": "2026-12-31T00:00:00.000Z"
+  },
+  {
+    "site": "somkiat.cc",
+    "title": "ความสามารถที่น่าสนใจใน PostgreSQL 19",
+    "url": "https://www.somkiat.cc/postgresql-19/",
+    "published": "2026-12-30T14:52:46.000Z"
+  },
+  {
+    "site": "mikkipastel.com",
+    "title": "Recap 2026",
+    "url": "https://www.mikkipastel.com/recap-2026/",
+    "published": "2026-12-30T11:48:12.000Z"
+  },
+  {
+    "site": "myifew.com",
+    "title": "ช่องเย็น แม่วงก์ จุดพักบนภูเขาที่หนูอยากชวนทำความรู้จัก",
+    "url": "https://myifew.com/8796/%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%a2%e0%b9%87%e0%b8%99-%e0%b9%81%e0%b8%a1%e0%b9%88%e0%b8%a7%e0%b8%87%e0%b8%81%e0%b9%8c-%e0%b8%88%e0%b8%b8%e0%b8%94%e0%b8%9e%e0%b8%b1%e0%b8%81%e0%b8%9a/",
+    "published": "2026-12-30T06:02:35.000Z"
+  },
+  {
     "site": "warongkon.dev",
     "title": "ส่งแล้ว ใครทำต่อ? ออกแบบสถานะคำขอกู้ให้คนอ่านรู้เรื่อง",
     "url": "https://warongkon.dev/loan-status-ux/",
@@ -10,12 +34,6 @@
     "title": "เพื่อนร่วมงานขอให้ผมหาแอปโน้ต ผมเลยสร้างเองกับ Claude แต่เธอก็ยังลืมว่ามีมันอยู่",
     "url": "https://creaml4tt3.me/blogs/why-i-built-thoth-notes-app-with-claude",
     "published": "2026-12-29T16:51:19.278Z"
-  },
-  {
-    "site": "myifew.com",
-    "title": "จดหมายปี 2026 ถึงพี่ฟิวส์",
-    "url": "https://myifew.com/8792/2026-chompoo-to-ifew/",
-    "published": "2026-12-29T16:46:38.000Z"
   },
   {
     "site": "fasu.dev",
@@ -36,22 +54,16 @@
     "published": "2026-12-29T00:00:00.000Z"
   },
   {
-    "site": "somkiat.cc",
-    "title": "ทำความรู้จักกับ Property-Based Testing (PBT)",
-    "url": "https://www.somkiat.cc/property-based-testing/",
-    "published": "2026-12-27T05:19:06.000Z"
+    "site": "mymoneytoolkit.app",
+    "title": "RMF ที่ถืออยู่ สลับไปธีมไหนได้บ้าง? เช็กได้ครบทุก บลจ. ในหน้าเดียว",
+    "url": "https://mymoneytoolkit.app/posts/rmf-theme",
+    "published": "2026-12-27T00:00:00.000Z"
   },
   {
     "site": "yothinix.com",
     "title": "Working how to work ภาค 2",
     "url": "https://yothinix.com/working-how-to-work-2/",
     "published": "2026-12-25T03:00:00.000Z"
-  },
-  {
-    "site": "mikkipastel.com",
-    "title": "ศัพท์ AI ที่ต้องรู้: Model, Harness, Skill, Context, MCP",
-    "url": "https://www.mikkipastel.com/ai-word-model-harness-skill-context/",
-    "published": "2026-12-23T15:11:45.000Z"
   },
   {
     "site": "karnwong.me",
@@ -88,12 +100,6 @@
     "title": "Grok Bot: The Finished AI Assistant",
     "url": "https://jitrak.dev/posts/post-48-grok-bot-the-finished-ai-assistant/",
     "published": "2026-12-07T19:25:00.000Z"
-  },
-  {
-    "site": "mymoneytoolkit.app",
-    "title": "Update Plan December 2026",
-    "url": "https://mymoneytoolkit.app/posts/update-plan-december-2026",
-    "published": "2026-12-05T00:00:00.000Z"
   },
   {
     "site": "birdmusic.cc",
@@ -190,12 +196,6 @@
     "title": "Upgrade Template ใหม่",
     "url": "https://pontakorn.dev/posts/upgrade-template/",
     "published": "2026-07-18T07:52:27.000Z"
-  },
-  {
-    "site": "sirilerk.com",
-    "title": "MongoDB Index กับการงมเข็มไปยัง Let's Encrypt EKU",
-    "url": "https://blog.sirilerk.com/blog/mongodb-and-let-s-encrypt-eku/",
-    "published": "2026-06-19T00:00:00.000Z"
   },
   {
     "site": "kusumotolab.com",
