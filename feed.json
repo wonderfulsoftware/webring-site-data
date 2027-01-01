@@ -1,5 +1,29 @@
 [
   {
+    "site": "yothinix.com",
+    "title": "2026 · ตานี้แมนขอคิดเอง",
+    "url": "https://yothinix.com/a-friday-in-2026/",
+    "published": "2027-01-01T04:14:30.000Z"
+  },
+  {
+    "site": "creaml4tt3.me",
+    "title": "New title at Thairath: Full-Stack Engineer",
+    "url": "https://creaml4tt3.me/journey",
+    "published": "2027-01-01T00:00:00.000Z"
+  },
+  {
+    "site": "nitpum.com",
+    "title": "My travel journal Makeine & Toyohashi 2025",
+    "url": "https://nitpum.com/post/makeine-toyohashi-2025/",
+    "published": "2026-12-31T16:20:09.000Z"
+  },
+  {
+    "site": "debuggingsoft.com",
+    "title": "2026 แย่ และดีปนกันไป",
+    "url": "https://naiwaen.debuggingsoft.com/2026/12/2026-year-in-review/",
+    "published": "2026-12-31T05:10:00.000Z"
+  },
+  {
     "site": "sirilerk.com",
     "title": "Summary 2026",
     "url": "https://blog.sirilerk.com/blog/summary-2026/",
@@ -30,22 +54,10 @@
     "published": "2026-12-30T02:00:00.000Z"
   },
   {
-    "site": "creaml4tt3.me",
-    "title": "เพื่อนร่วมงานขอให้ผมหาแอปโน้ต ผมเลยสร้างเองกับ Claude แต่เธอก็ยังลืมว่ามีมันอยู่",
-    "url": "https://creaml4tt3.me/blogs/why-i-built-thoth-notes-app-with-claude",
-    "published": "2026-12-29T16:51:19.278Z"
-  },
-  {
     "site": "fasu.dev",
     "title": "Why a LINE bot shows \"Read\" but never replies",
     "url": "https://fasu.dev/writings/why-a-line-bot-shows-read-but-never-replies/",
     "published": "2026-12-29T12:28:32.000Z"
-  },
-  {
-    "site": "debuggingsoft.com",
-    "title": "Transformer ต่างกับ Looped Transformer อย่างไร",
-    "url": "https://naiwaen.debuggingsoft.com/2026/12/transformer-vs-looped-transformer/",
-    "published": "2026-12-29T10:20:02.000Z"
   },
   {
     "site": "blog.ninprd.com",
@@ -58,12 +70,6 @@
     "title": "RMF ที่ถืออยู่ สลับไปธีมไหนได้บ้าง? เช็กได้ครบทุก บลจ. ในหน้าเดียว",
     "url": "https://mymoneytoolkit.app/posts/rmf-theme",
     "published": "2026-12-27T00:00:00.000Z"
-  },
-  {
-    "site": "yothinix.com",
-    "title": "Working how to work ภาค 2",
-    "url": "https://yothinix.com/working-how-to-work-2/",
-    "published": "2026-12-25T03:00:00.000Z"
   },
   {
     "site": "karnwong.me",
@@ -154,12 +160,6 @@
     "title": "Building a Reliable Medallion Pipeline with Traffy Fondue, BigQuery, and Apache Iceberg",
     "url": "https://mesodiar.com/2026/10/15/building-a-reliable-medallion-pipeline-with-traffy-fondue-bigquery-and-apache-iceberg/",
     "published": "2026-10-15T13:18:01.000Z"
-  },
-  {
-    "site": "nitpum.com",
-    "title": "Octopath Traveler ขายบน GOG แล้วและกำลังลดราคา",
-    "url": "https://nitpum.com/post/gog-octopath-traveler/",
-    "published": "2026-10-08T18:24:04.000Z"
   },
   {
     "site": "neizod.dev",
